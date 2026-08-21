@@ -1,0 +1,97 @@
+{
+  "pages": [
+    {
+      "id": "styles",
+      "name": "广告区样式"
+    },
+    {
+      "id": "placement",
+      "name": "落位方案"
+    }
+  ],
+  "artboards": [
+    {
+      "file": "RailGlow.dc.html",
+      "title": "B · 无框发光（已选定，/home-ads-v2）",
+      "page": "styles",
+      "x": 0,
+      "y": 0,
+      "w": 1240,
+      "h": 305
+    },
+    {
+      "file": "RailGlass.dc.html",
+      "title": "A · 玻璃面板（原版，/home-ads）",
+      "page": "styles",
+      "x": 0,
+      "y": 400,
+      "w": 1240,
+      "h": 324
+    },
+    {
+      "file": "RailShelf.dc.html",
+      "title": "C · 嵌入暗托板（仅设计稿）",
+      "page": "styles",
+      "x": 0,
+      "y": 820,
+      "w": 1240,
+      "h": 324
+    },
+    {
+      "file": "Main.dc.html",
+      "title": "广告位在 hero 内",
+      "page": "placement",
+      "x": 0,
+      "y": 0,
+      "w": 1440,
+      "h": 864
+    },
+    {
+      "file": "AboveHero.dc.html",
+      "title": "广告带在 hero 上方",
+      "page": "placement",
+      "x": 1540,
+      "y": 0,
+      "w": 1440,
+      "h": 700
+    }
+  ],
+  "annotations": [
+    {
+      "id": "styles-brief",
+      "x": 1320,
+      "y": 0,
+      "w": 320,
+      "page": "styles",
+      "text": "三版内容完全一样：通栏横幅 1 条 + 横幅 2 栏 + 文字位 5×2。只有样式不同，方便直接比。\n\nB 和 A 都跑起来了，C 只有设计稿——挑中了我再实现。"
+    },
+    {
+      "id": "note-b",
+      "x": 1320,
+      "y": 200,
+      "w": 320,
+      "page": "styles",
+      "text": "B：不要外框。搜索框本身就是一块玻璃卡片，广告区再来一块等于把它复制了一遍。横幅自带同色投影像是在发光，文字位跟着用同一套发光语言，所以加重之后也没跑出去。招租位保持虚线且安静——它本来就是空的。"
+    },
+    {
+      "id": "note-a",
+      "x": 1320,
+      "y": 430,
+      "w": 320,
+      "page": "styles",
+      "text": "A：玻璃面板。边界最清楚，广告和内容不会混，但整块容易被当成“广告框”直接跳过。"
+    },
+    {
+      "id": "note-c",
+      "x": 1320,
+      "y": 850,
+      "w": 320,
+      "page": "styles",
+      "text": "C：把广告区做成一块凹进去的暗托板，格子是实色的“按键”。最有秩序感，也最不抢搜索框；缺点是深色叠深色，气氛偏静。"
+    }
+  ],
+  "launch": {
+    "view": "canvas",
+    "page": "styles"
+  }
+}
